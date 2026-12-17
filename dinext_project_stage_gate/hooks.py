@@ -223,8 +223,6 @@ doctype_js = {
 # ------------
 
 # before_install = "dinext_project_stage_gate.install.before_install"
-after_install = "dinext_project_stage_gate.install.after_install"
-after_migrate = "dinext_project_stage_gate.install.after_migrate"
 
 # Uninstallation
 # ------------
@@ -385,3 +383,5 @@ scheduler_events = {
 workflow_approval_email_profile_providers = ["dinext_project_stage_gate.workflow_settings.email_profiles"]
 
 workflow_approval_preserve_fixture_transition_ids = ['Project Gate Checkpoint Workflow', 'Project Stage Workflow']
+
+dinext_dashboard_providers = ["dinext_project_stage_gate.dashboard.provide"]
